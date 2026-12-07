@@ -10,6 +10,7 @@ Chaque version de l'installeur est analysée par environ 70 antivirus sur VirusT
 
 | Version | Résultat | Empreinte SHA-256 de `Glass-Dock-Setup.exe` |
 |---|---|---|
+| 1.3.0 | ✅ [0 détection](https://www.virustotal.com/gui/file/223fb2f0134c5b150056c14a856c136eb1d892b3e824ad552f5904f1949b783f/detection) | `223FB2F0134C5B150056C14A856C136EB1D892B3E824AD552F5904F1949B783F` |
 | 1.2.7 | ✅ [0 détection](https://www.virustotal.com/gui/file/b65328bebc6bd0cca0517ddeb9c9d836ea7a590fffba8c54227763c0c3b3dec6/detection) | `B65328BEBC6BD0CCA0517DDEB9C9D836EA7A590FFFBA8C54227763C0C3B3DEC6` |
 | 1.2.6 | ✅ [0 détection](https://www.virustotal.com/gui/file/8741c18d6b25a98962c7cb2fc69226c4fdb256936887de0876fc5889f2e80338/detection) | `8741C18D6B25A98962C7CB2FC69226C4FDB256936887DE0876FC5889F2E80338` |
 | 1.2.5 | ✅ [0 détection](https://www.virustotal.com/gui/file/686324eb4a8c87490cb3ca7204a77d77431bb1a5f80f357e0f8ead7b2f44ae9d/detection) | `686324EB4A8C87490CB3CA7204A77D77431BB1A5F80F357E0F8EAD7B2F44AE9D` |
@@ -23,6 +24,8 @@ Chaque version de l'installeur est analysée par environ 70 antivirus sur VirusT
 - Il remplace la barre des tâches : il la cache et affiche le dock à la place.
 - Il écoute la touche Windows **seule**, pour ouvrir le dock. Il ne lit ni n'enregistre aucune autre touche.
 - Il lit, **sur ton PC seulement** : la liste de tes apps et fenêtres ouvertes, les infos de ton téléphone données par Phone Link, et le son de SteelSeries Sonar si tu l'as.
+- **Verre liquide** (depuis la 1.3.0) : pour dessiner ce qu'on voit à travers le verre, il capture l'image de l'écran et des fenêtres qui sont derrière lui. Ces images restent dans la mémoire de ton PC, le temps de l'affichage : elles ne sont **jamais enregistrées ni envoyées**.
+- Il garde dans son dossier de réglages, sur ton PC seulement : tes réglages, une copie réduite de ton fond d'écran, et un petit journal technique des clics sur le dock, pour trouver les bugs. Rien de tout ça n'est envoyé.
 - **Compteur anonyme** : au plus une fois par jour, il envoie un identifiant tiré au hasard (jeté aussitôt), le numéro de version, la langue et la version de Windows, pour savoir combien de personnes utilisent le dock. Aucune donnée personnelle : pas de compte, pas de nom, pas d'adresse IP conservée, pas de liste d'apps, pas de fichiers, aucune frappe clavier.
 - Il se lance avec Windows. Tu peux l'enlever dans les réglages du dock.
 
@@ -54,6 +57,7 @@ Every installer release is scanned by about 70 antivirus engines on VirusTotal.
 
 | Version | Result | SHA-256 of `Glass-Dock-Setup.exe` |
 |---|---|---|
+| 1.3.0 | ✅ [0 detections](https://www.virustotal.com/gui/file/223fb2f0134c5b150056c14a856c136eb1d892b3e824ad552f5904f1949b783f/detection) | `223FB2F0134C5B150056C14A856C136EB1D892B3E824AD552F5904F1949B783F` |
 | 1.2.7 | ✅ [0 detections](https://www.virustotal.com/gui/file/b65328bebc6bd0cca0517ddeb9c9d836ea7a590fffba8c54227763c0c3b3dec6/detection) | `B65328BEBC6BD0CCA0517DDEB9C9D836EA7A590FFFBA8C54227763C0C3B3DEC6` |
 | 1.2.6 | ✅ [0 detections](https://www.virustotal.com/gui/file/8741c18d6b25a98962c7cb2fc69226c4fdb256936887de0876fc5889f2e80338/detection) | `8741C18D6B25A98962C7CB2FC69226C4FDB256936887DE0876FC5889F2E80338` |
 | 1.2.5 | ✅ [0 detections](https://www.virustotal.com/gui/file/686324eb4a8c87490cb3ca7204a77d77431bb1a5f80f357e0f8ead7b2f44ae9d/detection) | `686324EB4A8C87490CB3CA7204A77D77431BB1A5F80F357E0F8EAD7B2F44AE9D` |
@@ -67,6 +71,8 @@ Every installer release is scanned by about 70 antivirus engines on VirusTotal.
 - It replaces the taskbar: it hides it and shows the dock instead.
 - It listens for the Windows key **on its own**, to open the dock. It doesn't read or record any other key.
 - It reads, **on your PC only**: your apps and open windows, your phone info provided by Phone Link, and SteelSeries Sonar audio if you have it.
+- **Liquid glass** (since 1.3.0): to draw what you see through the glass, it captures the image of the screen and of the windows behind it. These images stay in your PC's memory while they are displayed: they are **never saved or sent**.
+- It keeps in its settings folder, on your PC only: your settings, a reduced copy of your wallpaper, and a small technical log of clicks on the dock, used to find bugs. None of it is sent.
 - **Anonymous counter**: at most once a day, it sends a random throwaway ID, the version number, the language and the Windows version, to know how many people use the dock. No personal data: no account, no name, no stored IP address, no app list, no files, no keystrokes.
 - It starts with Windows. You can turn this off in the dock's settings.
 

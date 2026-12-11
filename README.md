@@ -1,97 +1,104 @@
 <div align="center">
 
-<img src="docs/hero.png" alt="Glass Dock sur Windows 11" width="100%">
+<br>
+
+<img src="docs/logo.png" alt="" width="112">
 
 # Glass Dock
 
-<sub>🇫🇷 Français · <a href="README.en.md">🇬🇧 English</a></sub>
+**La barre des tâches de Windows, refaite en verre.**
 
-### La barre des tâches que Windows aurait dû avoir.
-
-Un dock en verre sombre, fluide et animé, qui remplace la barre des tâches de Windows 10 et 11.
+<sub>Français · <a href="README.en.md">English</a></sub>
 
 <br>
 
-[![Télécharger pour Windows](https://img.shields.io/badge/Télécharger_pour_Windows-gratuit-ffffff?style=for-the-badge&logo=windows11&logoColor=111111&labelColor=e9e9ef)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe)
+[![Télécharger pour Windows](https://img.shields.io/badge/Télécharger_pour_Windows-111111?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe)
 
-<sub>Gratuit · Sans compte · Mises à jour automatiques · Désinstallation propre</sub>
+<sub>Gratuit · Windows 10 et 11 · Sans compte · Mises à jour automatiques</sub>
 
 <br>
 
-[![Offrir un café](https://img.shields.io/badge/Offrir_un_caf%C3%A9-Ko--fi-ff5e5b?style=flat-square&logo=kofi&logoColor=white)](https://ko-fi.com/glassdock)
+<img src="docs/hero.png" alt="Glass Dock : le dock, le menu des apps et le centre de contrôle" width="100%">
 
-[![Version](https://img.shields.io/github/v/release/Nixouuu/glass-dock?style=flat-square&label=version&color=7b5cff)](https://github.com/Nixouuu/glass-dock/releases/latest)
-[![Téléchargements](https://img.shields.io/github/downloads/Nixouuu/glass-dock/total?style=flat-square&label=t%C3%A9l%C3%A9chargements&color=1fd1f9)](https://github.com/Nixouuu/glass-dock/releases)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0_d%C3%A9tection-2ea043?style=flat-square&logo=virustotal&logoColor=white)](SECURITY.md)
+<br>
+
+[![Version](https://img.shields.io/github/v/release/Nixouuu/glass-dock?style=flat-square&label=version&color=333333&labelColor=111111)](https://github.com/Nixouuu/glass-dock/releases/latest)
+[![Téléchargements](https://img.shields.io/github/downloads/Nixouuu/glass-dock/total?style=flat-square&label=t%C3%A9l%C3%A9chargements&color=333333&labelColor=111111)](https://github.com/Nixouuu/glass-dock/releases)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0_d%C3%A9tection-333333?style=flat-square&labelColor=111111)](SECURITY.md)
 
 </div>
 
 <br>
 
-|  |  |
-|---|---|
-| 🪟 **Un vrai dock**<br>Effet loupe, icônes qui rebondissent, halo de lumière au survol. Tes apps épinglées et ouvertes, au même endroit. | ✨ **Glass Live**<br>Ta musique, un minuteur, la batterie de tes AirPods. Glisse la pastille pour passer de l'un à l'autre. |
-| 🎛️ **Centre de contrôle**<br>Wi-Fi, Bluetooth, son, luminosité, minuteur. Tout est à un clic, sans fouiller dans les paramètres. | ⚡ **Touche Windows**<br>Le dock apparaît par-dessus tout, même en plein écran. Le menu Apps trouve n'importe quelle app dès que tu tapes. |
+<table>
+<tr><td width="50%"><b>Le dock</b><br>Tes apps épinglées et ouvertes, effet loupe et vrai verre liquide.</td><td width="50%"><b>Glass Live</b><br>Ta musique, un minuteur, tes écouteurs et tes appels Discord, à côté du dock.</td></tr>
+<tr><td width="50%"><b>Le centre de contrôle</b><br>Wi-Fi, Bluetooth, son, luminosité et minuteur, en un clic.</td><td width="50%"><b>La touche Windows</b><br>Le dock passe par-dessus tout, et le menu des apps trouve tout dès que tu tapes.</td></tr>
+</table>
+
+<br>
 
 <div align="center">
-<br>
-<img src="docs/live.png" alt="Glass Live : musique, minuteur, AirPods" width="100%">
+
+### Tout à un clic
+
+Le calendrier, le Wi-Fi, le Bluetooth, le son et ta musique, juste au-dessus du dock.
+
+<img src="docs/menus.png" alt="Le calendrier et le Wi-Fi de Glass Dock" width="100%">
+
+<br><br>
+
+### Prêt en une minute
+
+Un accueil qui règle le dock avec toi, étape par étape. Tout ce que tu touches change en direct.
+
+<img src="docs/accueil.png" alt="L'accueil de Glass Dock" width="100%">
+
 </div>
 
-## Installer en 30 secondes
+<br>
 
-1. **[Télécharge Glass Dock](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe)**.
-2. Ouvre le fichier et suis l'accueil (Rapide ou Personnaliser).
-3. C'est tout. Les nouvelles versions arrivent toutes seules.
+## Installer
 
-> Windows peut afficher « Windows a protégé votre ordinateur » : c'est normal pour une app indépendante, pas encore signée. Clique **Informations complémentaires**, puis **Exécuter quand même**.
+1. [Télécharge Glass Dock](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe).
+2. Ouvre le fichier et suis l'accueil.
+3. C'est tout : les nouvelles versions arrivent toutes seules.
+
+> Windows peut afficher « Windows a protégé votre ordinateur » : c'est normal pour une app indépendante pas encore signée. Clique **Informations complémentaires**, puis **Exécuter quand même**. Le fichier est vérifié sur VirusTotal à chaque version : voir [SECURITY.md](SECURITY.md).
 
 ## Questions
 
 <details>
 <summary><b>Est-ce que ça touche à mes données ?</b></summary>
 <br>
-Non. Glass Dock tourne seulement sur ton PC. Aucun compte, aucune pub, rien n'est envoyé. La seule connexion sert à vérifier s'il y a une nouvelle version.
+Non. Pas de compte, pas de pub, rien de personnel n'est envoyé. Le dock vérifie les mises à jour sur cette page et envoie un compteur anonyme (combien de PC l'utilisent). Tout est expliqué dans <a href="SECURITY.md">SECURITY.md</a>.
 </details>
 
 <details>
-<summary><b>Et si je veux revenir à la barre des tâches de Windows ?</b></summary>
+<summary><b>Comment revenir à la barre des tâches de Windows ?</b></summary>
 <br>
-Paramètres Windows → Applications → <b>Glass Dock</b> → Désinstaller. La barre des tâches revient exactement comme avant.
+Paramètres Windows → Applications → <b>Glass Dock</b> → Désinstaller. La barre des tâches revient comme avant.
 </details>
 
 <details>
 <summary><b>Ça marche avec mes AirPods ?</b></summary>
 <br>
-Oui : connecter et déconnecter en un clic. Avec <a href="https://apps.microsoft.com/search?query=magicpods">MagicPods</a> installé, tu vois aussi la batterie gauche, droite et du boîtier.
+Oui : connexion en un clic. Avec <a href="https://apps.microsoft.com/search?query=magicpods">MagicPods</a>, tu vois aussi la batterie de chaque écouteur et du boîtier.
 </details>
 
 <details>
 <summary><b>J'utilise SteelSeries Sonar, ça marche ?</b></summary>
 <br>
-Oui ! Glass Dock contrôle Sonar directement : volume général et mix Jeu / Chat / Média / Aux / Micro dans le centre de contrôle. Sans Sonar, il utilise le volume de Windows.
-</details>
-
-<details>
-<summary><b>C'est en anglais aussi ?</b></summary>
-<br>
-Oui : Glass Dock est en français et en anglais. Il prend la langue de Windows, et tu peux changer dans les Réglages.
+Oui : le volume et le mix Jeu, Chat, Média, Aux et Micro sont dans le centre de contrôle. Sans Sonar, c'est le volume de Windows.
 </details>
 
 <details>
 <summary><b>C'est vraiment gratuit ?</b></summary>
 <br>
-Oui, et ça va le rester. Pas de pub, pas de version payante. Si tu aimes Glass Dock, tu peux <a href="https://ko-fi.com/glassdock">m'offrir un café sur Ko-fi</a> : totalement optionnel, ça m'aide à continuer.
-</details>
-
-<details>
-<summary><b>Comment je reçois les nouveautés ?</b></summary>
-<br>
-Automatiquement : le dock te propose de redémarrer, puis te montre ce qui a changé. Toutes les versions sont dans les <a href="https://github.com/Nixouuu/glass-dock/releases">Releases</a>.
+Oui, et ça va le rester. Si tu aimes Glass Dock, tu peux <a href="https://ko-fi.com/glassdock">m'offrir un café sur Ko-fi</a>.
 </details>
 
 <br>
 
 <div align="center">
-<sub>Fait avec soin par <b>nixouuu</b> · <a href="https://github.com/Nixouuu/glass-dock/releases">Nouveautés</a> · <a href="https://ko-fi.com/glassdock">☕ Soutenir</a></sub>
+<sub>Fait par <b>nixouuu</b> · <a href="https://github.com/Nixouuu/glass-dock/releases">Nouveautés</a> · <a href="SECURITY.md">Sécurité</a> · <a href="https://ko-fi.com/glassdock">Soutenir</a></sub>
 </div>

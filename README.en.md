@@ -1,97 +1,104 @@
 <div align="center">
 
-<img src="docs/hero.png" alt="Glass Dock on Windows 11" width="100%">
+<br>
+
+<img src="docs/logo.png" alt="" width="112">
 
 # Glass Dock
 
-<sub><a href="README.md">🇫🇷 Français</a> · 🇬🇧 English</sub>
+**The Windows taskbar, rebuilt in glass.**
 
-### The taskbar Windows should have had.
-
-A dark glass dock, smooth and animated, that replaces the Windows 10 and 11 taskbar.
+<sub><a href="README.md">Français</a> · English</sub>
 
 <br>
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-free-ffffff?style=for-the-badge&logo=windows11&logoColor=111111&labelColor=e9e9ef)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-111111?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe)
 
-<sub>Free · No account · Automatic updates · Clean uninstall</sub>
+<sub>Free · Windows 10 and 11 · No account · Automatic updates</sub>
 
 <br>
 
-[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-Ko--fi-ff5e5b?style=flat-square&logo=kofi&logoColor=white)](https://ko-fi.com/glassdock)
+<img src="docs/hero.png" alt="Glass Dock: the dock, the apps menu and the control center" width="100%">
 
-[![Version](https://img.shields.io/github/v/release/Nixouuu/glass-dock?style=flat-square&label=version&color=7b5cff)](https://github.com/Nixouuu/glass-dock/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Nixouuu/glass-dock/total?style=flat-square&label=downloads&color=1fd1f9)](https://github.com/Nixouuu/glass-dock/releases)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-0_detections-2ea043?style=flat-square&logo=virustotal&logoColor=white)](SECURITY.md)
+<br>
+
+[![Version](https://img.shields.io/github/v/release/Nixouuu/glass-dock?style=flat-square&label=version&color=333333&labelColor=111111)](https://github.com/Nixouuu/glass-dock/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Nixouuu/glass-dock/total?style=flat-square&label=downloads&color=333333&labelColor=111111)](https://github.com/Nixouuu/glass-dock/releases)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0_detections-333333?style=flat-square&labelColor=111111)](SECURITY.md)
 
 </div>
 
 <br>
 
-|  |  |
-|---|---|
-| 🪟 **A real dock**<br>Magnification, bouncing icons, a glow of light on hover. Your pinned and open apps, in one place. | ✨ **Glass Live**<br>Your music, a timer, your AirPods battery. Swipe the pill to switch between them. |
-| 🎛️ **Control Center**<br>Wi-Fi, Bluetooth, sound, brightness, timer. Everything one click away, no digging through settings. | ⚡ **Windows key**<br>The dock shows up over everything, even in fullscreen. The app menu finds any app as soon as you type. |
+<table>
+<tr><td width="50%"><b>The dock</b><br>Your pinned and open apps, magnification and real liquid glass.</td><td width="50%"><b>Glass Live</b><br>Your music, a timer, your earbuds and your Discord calls, next to the dock.</td></tr>
+<tr><td width="50%"><b>The control center</b><br>Wi-Fi, Bluetooth, sound, brightness and timer, in one click.</td><td width="50%"><b>The Windows key</b><br>The dock shows over everything, and the apps menu finds anything as you type.</td></tr>
+</table>
+
+<br>
 
 <div align="center">
-<br>
-<img src="docs/live.png" alt="Glass Live: music, timer, AirPods" width="100%">
+
+### Everything in one click
+
+Calendar, Wi-Fi, Bluetooth, sound and your music, right above the dock.
+
+<img src="docs/menus.png" alt="Glass Dock calendar and Wi-Fi" width="100%">
+
+<br><br>
+
+### Ready in a minute
+
+A welcome screen sets up the dock with you, step by step. Everything you touch changes live.
+
+<img src="docs/accueil.png" alt="Glass Dock welcome screen" width="100%">
+
 </div>
 
-## Install in 30 seconds
+<br>
 
-1. **[Download Glass Dock](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe)**.
-2. Open the file and follow the welcome screen (Quick or Customize).
-3. That's it. New versions arrive on their own.
+## Install
 
-> Windows may show "Windows protected your PC": that's normal for an independent app that isn't signed yet. Click **More info**, then **Run anyway**.
+1. [Download Glass Dock](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe).
+2. Open the file and follow the welcome screen.
+3. That's it: new versions arrive on their own.
+
+> Windows may show "Windows protected your PC": this is normal for an independent app that is not signed yet. Click **More info**, then **Run anyway**. Every version is checked on VirusTotal: see [SECURITY.md](SECURITY.md).
 
 ## Questions
 
 <details>
 <summary><b>Does it touch my data?</b></summary>
 <br>
-No. Glass Dock only runs on your PC. No account, no ads, nothing is sent. The only connection checks whether a new version is out.
+No. No account, no ads, nothing personal is sent. The dock checks for updates on this page and sends an anonymous counter (how many PCs use it). Everything is explained in <a href="SECURITY.md">SECURITY.md</a>.
 </details>
 
 <details>
-<summary><b>What if I want the Windows taskbar back?</b></summary>
+<summary><b>How do I go back to the Windows taskbar?</b></summary>
 <br>
-Windows Settings → Apps → <b>Glass Dock</b> → Uninstall. The taskbar comes back exactly as it was.
+Windows Settings → Apps → <b>Glass Dock</b> → Uninstall. The taskbar comes back as it was.
 </details>
 
 <details>
 <summary><b>Does it work with my AirPods?</b></summary>
 <br>
-Yes: connect and disconnect in one click. With <a href="https://apps.microsoft.com/search?query=magicpods">MagicPods</a> installed, you also see the left, right and case battery.
+Yes: connect in one click. With <a href="https://apps.microsoft.com/search?query=magicpods">MagicPods</a>, you also see the battery of each earbud and the case.
 </details>
 
 <details>
 <summary><b>I use SteelSeries Sonar, does it work?</b></summary>
 <br>
-Yes! Glass Dock controls Sonar directly: master volume and the Game / Chat / Media / Aux / Mic mix in the Control Center. Without Sonar, it uses the Windows volume.
-</details>
-
-<details>
-<summary><b>Is it in French too?</b></summary>
-<br>
-Yes: Glass Dock is in English and French. It follows your Windows language, and you can switch in Settings.
+Yes: the volume and the Game, Chat, Media, Aux and Mic mix are in the control center. Without Sonar, it uses the Windows volume.
 </details>
 
 <details>
 <summary><b>Is it really free?</b></summary>
 <br>
-Yes, and it will stay that way. No ads, no paid version. If you like Glass Dock, you can <a href="https://ko-fi.com/glassdock">buy me a coffee on Ko-fi</a>: totally optional, it helps me keep going.
-</details>
-
-<details>
-<summary><b>How do I get new features?</b></summary>
-<br>
-Automatically: the dock offers to restart, then shows you what changed. Every version is in the <a href="https://github.com/Nixouuu/glass-dock/releases">Releases</a>.
+Yes, and it will stay that way. If you like Glass Dock, you can <a href="https://ko-fi.com/glassdock">buy me a coffee on Ko-fi</a>.
 </details>
 
 <br>
 
 <div align="center">
-<sub>Made with care by <b>nixouuu</b> · <a href="https://github.com/Nixouuu/glass-dock/releases">What's new</a> · <a href="https://ko-fi.com/glassdock">☕ Support</a></sub>
+<sub>Made by <b>nixouuu</b> · <a href="https://github.com/Nixouuu/glass-dock/releases">What's new</a> · <a href="SECURITY.md">Security</a> · <a href="https://ko-fi.com/glassdock">Support</a></sub>
 </div>

@@ -8,7 +8,7 @@
 
 **La barre des tâches de Windows, refaite en verre.**
 
-<sub>Français · <a href="README.en.md">English</a></sub>
+<sub>Français · <a href="README.en.md">English</a> · <a href="README.zh-CN.md">简体中文</a></sub>
 
 <br>
 

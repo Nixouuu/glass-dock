@@ -1,0 +1,109 @@
+{
+  "id": "v1",
+  "ouvert": true,
+  "question": {
+    "fr": "La prochaine grosse mise à jour ?",
+    "en": "The next big update?",
+    "ru": "Следующее большое обновление?",
+    "uk": "Наступне велике оновлення?",
+    "es": "¿La próxima gran actualización?",
+    "pt-BR": "A próxima grande atualização?",
+    "pt-PT": "A próxima grande atualização?",
+    "zh": "下一个大更新？",
+    "he": "העדכון הגדול הבא?"
+  },
+  "choix": [
+    {
+      "id": "ecrans",
+      "fr": "Dock sur tous les écrans",
+      "en": "Dock on every screen",
+      "ru": "Док на всех экранах",
+      "uk": "Док на всіх екранах",
+      "desc": {
+        "fr": "Un dock complet sur chaque écran : ses apps ouvertes, ses menus, son verre.",
+        "en": "A full dock on every screen: its open apps, its menus, its glass.",
+        "ru": "Полный док на каждом экране: открытые приложения, меню, стекло.",
+        "uk": "Повний док на кожному екрані: відкриті програми, меню, скло.",
+        "es": "Un dock completo en cada pantalla: sus apps abiertas, sus menús, su cristal.",
+        "pt-BR": "Um dock completo em cada tela: apps abertos, menus, vidro.",
+        "pt-PT": "Um dock completo em cada ecrã: apps abertas, menus, vidro.",
+        "zh": "每个屏幕都有完整的程序坞：打开的应用、菜单、玻璃效果。",
+        "he": "דוק מלא בכל מסך: האפליקציות הפתוחות, התפריטים, הזכוכית."
+      },
+      "es": "Dock en todas las pantallas",
+      "pt-BR": "Dock em todas as telas",
+      "pt-PT": "Dock em todos os ecrãs",
+      "zh": "所有屏幕都有程序坞",
+      "he": "דוק בכל המסכים"
+    },
+    {
+      "id": "ile",
+      "fr": "Île dynamique",
+      "en": "Dynamic island",
+      "ru": "Динамический остров",
+      "uk": "Динамічний острів",
+      "desc": {
+        "fr": "Une pastille en verre en haut de l’écran : ta musique, tes appels, tes minuteurs. Elle s’ouvre quand il se passe quelque chose.",
+        "en": "A glass pill at the top of the screen: your music, calls, timers. It opens when something happens.",
+        "ru": "Стеклянная капсула вверху экрана: музыка, звонки, таймеры. Раскрывается, когда что-то происходит.",
+        "uk": "Скляна капсула вгорі екрана: музика, дзвінки, таймери. Розкривається, коли щось відбувається.",
+        "es": "Una píldora de cristal arriba de la pantalla: tu música, llamadas, temporizadores. Se abre cuando pasa algo.",
+        "pt-BR": "Uma pílula de vidro no topo da tela: sua música, chamadas, timers. Ela abre quando algo acontece.",
+        "pt-PT": "Uma pílula de vidro no topo do ecrã: a tua música, chamadas, temporizadores. Abre quando algo acontece.",
+        "zh": "屏幕顶部的玻璃胶囊：音乐、通话、计时器。有事发生时自动展开。",
+        "he": "גלולת זכוכית בראש המסך: המוזיקה, השיחות, הטיימרים. נפתחת כשמשהו קורה."
+      },
+      "es": "Isla dinámica",
+      "pt-BR": "Ilha dinâmica",
+      "pt-PT": "Ilha dinâmica",
+      "zh": "灵动岛",
+      "he": "אי דינמי"
+    },
+    {
+      "id": "widgets",
+      "fr": "Widgets sur le bureau",
+      "en": "Desktop widgets",
+      "ru": "Виджеты на рабочем столе",
+      "uk": "Віджети на робочому столі",
+      "desc": {
+        "fr": "Des blocs en verre posés sur ton bureau : météo, horloge, musique, agenda. Tu les places où tu veux.",
+        "en": "Glass blocks on your desktop: weather, clock, music, calendar. Put them wherever you want.",
+        "ru": "Стеклянные блоки на рабочем столе: погода, часы, музыка, календарь. Ставь куда хочешь.",
+        "uk": "Скляні блоки на робочому столі: погода, годинник, музика, календар. Став куди хочеш.",
+        "es": "Bloques de cristal en tu escritorio: clima, reloj, música, agenda. Ponlos donde quieras.",
+        "pt-BR": "Blocos de vidro na sua área de trabalho: clima, relógio, música, agenda. Coloque onde quiser.",
+        "pt-PT": "Blocos de vidro no teu ambiente de trabalho: tempo, relógio, música, agenda. Põe-nos onde quiseres.",
+        "zh": "放在桌面上的玻璃方块：天气、时钟、音乐、日历。想放哪就放哪。",
+        "he": "בלוקים מזכוכית על שולחן העבודה: מזג אוויר, שעון, מוזיקה, יומן. שים אותם איפה שתרצה."
+      },
+      "es": "Widgets en el escritorio",
+      "pt-BR": "Widgets na área de trabalho",
+      "pt-PT": "Widgets no ambiente de trabalho",
+      "zh": "桌面小组件",
+      "he": "ווידג׳טים על שולחן העבודה"
+    },
+    {
+      "id": "position",
+      "fr": "Dock où tu veux",
+      "en": "Dock anywhere",
+      "ru": "Док где угодно",
+      "uk": "Док де завгодно",
+      "desc": {
+        "fr": "En bas, en haut, à gauche ou à droite de l’écran. Les menus suivent.",
+        "en": "Bottom, top, left or right of the screen. Menus follow.",
+        "ru": "Внизу, вверху, слева или справа. Меню следуют за ним.",
+        "uk": "Внизу, вгорі, ліворуч чи праворуч. Меню слідують за ним.",
+        "es": "Abajo, arriba, a la izquierda o a la derecha. Los menús lo siguen.",
+        "pt-BR": "Embaixo, em cima, à esquerda ou à direita. Os menus acompanham.",
+        "pt-PT": "Em baixo, em cima, à esquerda ou à direita. Os menus acompanham.",
+        "zh": "底部、顶部、左侧或右侧。菜单跟着走。",
+        "he": "למטה, למעלה, משמאל או מימין. התפריטים עוברים איתו."
+      },
+      "es": "Dock donde quieras",
+      "pt-BR": "Dock onde quiser",
+      "pt-PT": "Dock onde quiseres",
+      "zh": "程序坞随处放",
+      "he": "דוק איפה שתרצה"
+    }
+  ]
+}

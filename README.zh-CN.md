@@ -8,7 +8,7 @@
 
 **用玻璃重做的 Windows 任务栏。**
 
-<sub><a href="README.md">Français</a> · <a href="README.en.md">English</a> · 简体中文</sub>
+<sub><a href="README.md">Français</a> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.pt-PT.md">Português (PT)</a> · 简体中文 · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.he.md">עברית</a></sub>
 
 <br>
 

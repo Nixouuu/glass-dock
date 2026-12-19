@@ -8,7 +8,7 @@
 
 **A barra de tarefas do Windows, recriada em vidro.**
 
-<sub><a href="README.md">Français</a> · <a href="README.en.md">English</a> · Português (BR)</sub>
+<sub><a href="README.md">Français</a> · <a href="README.en.md">English</a> · <a href="README.es.md">Español</a> · Português (BR) · <a href="README.pt-PT.md">Português (PT)</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.he.md">עברית</a></sub>
 
 <br>
 

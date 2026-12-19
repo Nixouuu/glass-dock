@@ -8,7 +8,7 @@
 
 **The Windows taskbar, rebuilt in glass.**
 
-<sub><a href="README.md">Français</a> · English · <a href="README.pt-BR.md">Português (BR)</a></sub>
+<sub><a href="README.md">Français</a> · English · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.pt-PT.md">Português (PT)</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.he.md">עברית</a></sub>
 
 <br>
 

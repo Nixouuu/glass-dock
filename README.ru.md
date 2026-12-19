@@ -12,7 +12,7 @@
 
 <br>
 
-[![Скачать для Windows](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C_%D0%B4%D0%BB%D1%8F_Windows-111111?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe)
+[![Скачать для Windows](https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C_%D0%B4%D0%BB%D1%8F_Windows-111111?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZyQV9QTNZ7)
 
 <sub>Бесплатно · Windows 10 и 11 · Без аккаунта · Автообновления</sub>
 

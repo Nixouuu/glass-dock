@@ -12,7 +12,7 @@
 
 <br>
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-111111?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-111111?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZyQV9QTNZ7)
 
 <sub>Free · Windows 10 and 11 · No account · Automatic updates</sub>
 

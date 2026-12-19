@@ -12,7 +12,7 @@
 
 <br>
 
-[![הורדה עבור Windows](https://img.shields.io/badge/%D7%94%D7%95%D7%A8%D7%93%D7%94_%D7%A2%D7%91%D7%95%D7%A8_Windows-111111?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe)
+[![הורדה עבור Windows](https://img.shields.io/badge/%D7%94%D7%95%D7%A8%D7%93%D7%94_%D7%A2%D7%91%D7%95%D7%A8_Windows-111111?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/Nixouuu/glass-dock/releases/latest/download/Glass-Dock-Setup.exe) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZyQV9QTNZ7)
 
 <sub>חינם · Windows 10 ו-11 · בלי חשבון · עדכונים אוטומטיים</sub>
 

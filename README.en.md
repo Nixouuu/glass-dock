@@ -8,7 +8,7 @@
 
 **The Windows taskbar, rebuilt in glass.**
 
-<sub><a href="README.md">Français</a> · English</sub>
+<sub><a href="README.md">Français</a> · English · <a href="README.pt-BR.md">Português (BR)</a></sub>
 
 <br>
 

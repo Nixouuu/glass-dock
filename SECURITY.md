@@ -93,7 +93,7 @@ Paramètres → Applications → Glass Dock → Désinstaller. Ta barre des tâc
 
 ### Pourquoi Windows affiche un avertissement ?
 
-Glass Dock n'a pas encore de certificat de signature reconnu par Windows, qui coûte cher. Windows SmartScreen affiche donc « Windows a protégé votre ordinateur » pour les nouvelles apps peu téléchargées. Clique sur **Informations complémentaires**, puis **Exécuter quand même**.
+Depuis la 2.1, l'installeur est signé avec mon propre certificat, au nom de `nixouuu`. Il montre que le fichier n'a pas changé depuis que je l'ai signé, mais Windows ne le reconnaît pas : un certificat reconnu coûte cher. Windows SmartScreen affiche donc « Windows a protégé votre ordinateur » pour les nouvelles apps peu téléchargées. Clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 
 ### Signaler un problème
 
@@ -192,7 +192,7 @@ Settings → Apps → Glass Dock → Uninstall. Your taskbar comes back as befor
 
 ### Why does Windows show a warning?
 
-Glass Dock doesn't have a code-signing certificate that Windows recognizes yet, since they're expensive. Windows SmartScreen shows "Windows protected your PC" for new apps with few downloads. Click **More info**, then **Run anyway**.
+Since 2.1, the installer is signed with my own certificate, issued to `nixouuu`. It shows that the file hasn't changed since I signed it, but Windows doesn't recognize it: a recognized certificate is expensive. That's why Windows SmartScreen shows "Windows protected your PC" for new apps with few downloads. Click **More info**, then **Run anyway**.
 
 ### Report a problem
 

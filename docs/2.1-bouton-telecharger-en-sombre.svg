@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="357" height="64" viewBox="0 0 357 64" role="img" aria-label="Download for Windows">
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ececec"/></linearGradient></defs>
+<rect x="1" y="4" width="355" height="59" rx="21.6" fill="#000" fill-opacity=".28"/>
+<rect x="1" y="1" width="355" height="60" rx="21.6" fill="url(#f)"/>
+<rect x="1.5" y="1.5" width="354" height="59" rx="21.1" fill="none" stroke="#000" stroke-opacity=".22"/>
+<path d="M21.6 2.5H335.4" stroke="#fff" stroke-opacity=".45" stroke-linecap="round"/>
+<g transform="translate(48.5 18.0) scale(1.0833)"><path d="M12 3v11.5M7 10l5 5 5-5M4 16v2.5A2.5 2.5 0 0 0 6.5 21h11a2.5 2.5 0 0 0 2.5-2.5V16" fill="none" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="86.5" y="38.0" xml:lang="en" direction="ltr" fill="#111111" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Roboto,'Helvetica Neue',Arial,'Noto Sans Arabic','Noto Sans Hebrew','Nirmala UI','Noto Sans Bengali','Kohinoor Bangla','Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="700">Download for Windows</text>
+</svg>

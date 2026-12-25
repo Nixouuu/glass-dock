@@ -11,6 +11,7 @@ Résultats des installeurs analysés sur VirusTotal, par environ 70 antivirus.
 
 | Version | Résultat | Empreinte SHA-256 de `Glass-Dock-Setup.exe` |
 |---|---|---|
+| 2.1.1 | ✅ [0 détection](https://www.virustotal.com/gui/file/c169231140d3d8291b4bd6cd4fd0778eed18d6571ddaaf705c29dcb63e48bd7e/detection) | `C169231140D3D8291B4BD6CD4FD0778EED18D6571DDAAF705C29DCB63E48BD7E` |
 | 2.1.0 | ✅ [0 détection](https://www.virustotal.com/gui/file/b02a16f2fd38f749d0559c13095842f4d6113a768decd99ca31d03435c5a694f/detection) | `B02A16F2FD38F749D0559C13095842F4D6113A768DECD99CA31D03435C5A694F` |
 | 2.0.2 | ✅ [0 détection](https://www.virustotal.com/gui/file/548e470879e64fc6d91faa967cc9b0eeb021aac94332891107a0b1fda152f4f2/detection) | `548E470879E64FC6D91FAA967CC9B0EEB021AAC94332891107A0B1FDA152F4F2` |
 | 2.0.1 | ✅ [0 détection](https://www.virustotal.com/gui/file/6fa9f549aa0ffbe21711a0623de2ddcec6811507d3f723fb0dad6e4cb26ab40c/detection) | `6FA9F549AA0FFBE21711A0623DE2DDCEC6811507D3F723FB0DAD6E4CB26AB40C` |
@@ -110,6 +111,7 @@ Results for the installers scanned on VirusTotal, by about 70 antivirus engines.
 
 | Version | Result | SHA-256 of `Glass-Dock-Setup.exe` |
 |---|---|---|
+| 2.1.1 | ✅ [0 detections](https://www.virustotal.com/gui/file/c169231140d3d8291b4bd6cd4fd0778eed18d6571ddaaf705c29dcb63e48bd7e/detection) | `C169231140D3D8291B4BD6CD4FD0778EED18D6571DDAAF705C29DCB63E48BD7E` |
 | 2.1.0 | ✅ [0 detections](https://www.virustotal.com/gui/file/b02a16f2fd38f749d0559c13095842f4d6113a768decd99ca31d03435c5a694f/detection) | `B02A16F2FD38F749D0559C13095842F4D6113A768DECD99CA31D03435C5A694F` |
 | 2.0.2 | ✅ [0 detections](https://www.virustotal.com/gui/file/548e470879e64fc6d91faa967cc9b0eeb021aac94332891107a0b1fda152f4f2/detection) | `548E470879E64FC6D91FAA967CC9B0EEB021AAC94332891107A0B1FDA152F4F2` |
 | 2.0.1 | ✅ [0 detections](https://www.virustotal.com/gui/file/6fa9f549aa0ffbe21711a0623de2ddcec6811507d3f723fb0dad6e4cb26ab40c/detection) | `6FA9F549AA0FFBE21711A0623DE2DDCEC6811507D3F723FB0DAD6E4CB26AB40C` |

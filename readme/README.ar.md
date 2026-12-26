@@ -14,6 +14,12 @@
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-ar-sombre.svg"><img src="../docs/linux-bouton-ar-clair.svg" alt="تنزيل لنظام Linux (نسخة تجريبية)"></picture></a>
+
+<sub>نسخة تجريبية · حاسوب 64 بت · جُرّبت على Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-ar.svg" alt="انضم إلى Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@
 > قد يعرض Windows الرسالة «قام Windows بحماية الكمبيوتر الخاص بك»: هذا طبيعي لتطبيق مستقل لا يعرف Windows توقيعه بعد. انقر على **مزيد من المعلومات**، ثم على **التشغيل على أي حال**. نتائج فحص VirusTotal وبصمة الملف موجودة في [SECURITY.md](../SECURITY.md).
 
 > **من المفيد أن تعرف.** تطبيق Glass Dock by Nixouuu مجاني ومتوفر هنا فقط، على GitHub. أما «GlassDock by MaMITs»، على Microsoft Store، فهو تطبيق آخر من فريق آخر: لا علاقة بين التطبيقين.
+
+## Linux (نسخة تجريبية)
+
+<img src="../docs/linux-centre-en.webp" alt="Glass Dock على Fedora KDE" width="100%">
+
+شريط Dock نفسه، على Linux. هذه أول نسخة للتجربة: توقّع بعض الأخطاء.
+
+1. [نزّل النسخة التجريبية لنظام Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (حاسوب 64 بت، 16 ميغابايت).
+2. استخرج المجلد، ثم انقر نقرًا مزدوجًا على `glass-dock`. إذا طرح عليك KDE سؤالًا، فاختر **شغّل**.
+3. لم يحدث شيء؟ افتح الطرفية داخل المجلد واكتب `sh installer.sh`.
+
+لا حاجة إلى كلمة مرور. لإلغاء التثبيت: قائمة التطبيقات، ثم النقر بالزر الأيمن على Glass Dock، ثم **إلغاء التثبيت**. لا توجد تحديثات تلقائية حاليًا: عُد إلى هنا للحصول على النسخة الجديدة، وستبقى إعداداتك كما هي.
+
+| سطح المكتب | الحالة |
+|---|---|
+| KDE Plasma (Wayland) | <span dir="rtl">جُرّب على Fedora 45، في جهاز افتراضي. يتطلب التمويه KWin 6.7.</span> |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | لم يُجرَّب بعد. |
+| GNOME (Ubuntu), X11 | غير مدعوم حاليًا. |
+
+**لم يُجرَّب بعد على حاسوب حقيقي:** شبكة Wi-Fi وBluetooth والبطارية وتعدّد الشاشات. **غير جاهز بعد على Linux:** Glass Club ومكالمات الهاتف ورسائله.
+
+هل من مشكلة؟ أخبرنا على [Discord](https://discord.gg/ZyQV9QTNZ7)، مع اسم توزيعة Linux وسطح المكتب لديك.
 
 ## أسئلة
 

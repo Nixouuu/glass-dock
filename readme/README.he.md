@@ -14,6 +14,12 @@
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-he-sombre.svg"><img src="../docs/linux-bouton-he-clair.svg" alt="הורדה עבור Linux (בטא)"></picture></a>
+
+<sub>בטא · מחשב 64 סיביות · נוסה ב-Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-he.svg" alt="הצטרפות ל-Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@ Dunes חינם לכולם. גחלים, כפור וניאון, ואחר כך של
 > ייתכן ש-Windows יציג "Windows הגן על המחשב שלך": זה רגיל לאפליקציה עצמאית ש-Windows עדיין לא מכיר את החתימה שלה. לחצו על **מידע נוסף**, ואז על **הפעל בכל זאת**. סריקות VirusTotal וטביעת האצבע של הקובץ נמצאות ב-[SECURITY.md](../SECURITY.md).
 
 > **כדאי לדעת.** האפליקציה Glass Dock by Nixouuu חינמית וזמינה רק כאן, ב-GitHub. האפליקציה "GlassDock by MaMITs", ב-Microsoft Store, היא אפליקציה אחרת של צוות אחר: אין קשר בין השתיים.
+
+## Linux (בטא)
+
+<img src="../docs/linux-centre-en.webp" alt="המעגן Glass Dock ב-Fedora KDE" width="100%">
+
+אותו מעגן, ב-Linux. זו גרסת ניסיון ראשונה: ייתכנו כמה באגים.
+
+1. [הורידו את גרסת הבטא ל-Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (מחשב 64 סיביות, 16 מ"ב).
+2. חלצו את התיקייה, ואז לחצו לחיצה כפולה על `glass-dock`. אם KDE שואל שאלה, בחרו **הרצה**.
+3. לא קורה כלום? פתחו מסוף בתוך התיקייה והקלידו `sh installer.sh`.
+
+לא צריך סיסמה. כדי להסיר: תפריט האפליקציות, לחיצה ימנית על Glass Dock, ואז **הסרת התקנה**. אין עדיין עדכונים אוטומטיים: חזרו לכאן בשביל הגרסה החדשה, ההגדרות שלכם נשמרות.
+
+| שולחן עבודה | מצב |
+|---|---|
+| KDE Plasma (Wayland) | <span dir="rtl">נוסה ב-Fedora 45, במכונה וירטואלית. הטשטוש דורש KWin 6.7.</span> |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | עוד לא נוסה. |
+| GNOME (Ubuntu), X11 | לא נתמך כרגע. |
+
+**עוד לא נוסה במחשב אמיתי:** Wi-Fi, Bluetooth, סוללה, כמה מסכים. **עוד לא מוכן ב-Linux:** Glass Club, שיחות והודעות מהטלפון.
+
+משהו לא עובד? ספרו לנו ב-[Discord](https://discord.gg/ZyQV9QTNZ7), עם שם ה-Linux ושולחן העבודה שלכם.
 
 ## שאלות
 

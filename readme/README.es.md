@@ -14,6 +14,12 @@ Un dock de cristal para Windows.
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-es-sombre.svg"><img src="../docs/linux-bouton-es-clair.svg" alt="Descargar para Linux (beta)"></picture></a>
+
+<sub>Beta · PC de 64 bits · Probado en Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-es.svg" alt="Únete al Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@ Color, cristal, tamaño: ves cada ajuste al instante. La primera vez, una pantal
 > Puede que Windows muestre "Windows protegió su PC": es normal para una app independiente cuya firma Windows todavía no conoce. Haz clic en **Más información** y luego en **Ejecutar de todas formas**. Los análisis de VirusTotal y el hash del archivo están en [SECURITY.md](../SECURITY.md).
 
 > **Conviene saberlo.** Glass Dock by Nixouuu es gratis y solo se descarga aquí, en GitHub. «GlassDock by MaMITs», en Microsoft Store, es otra app, hecha por otro equipo: no están relacionadas.
+
+## Linux (beta)
+
+<img src="../docs/linux-centre-en.webp" alt="Glass Dock en Fedora KDE" width="100%">
+
+El mismo dock, en Linux. Es una primera versión de prueba: puede tener algunos errores.
+
+1. [Descarga la beta para Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (PC de 64 bits, 16 MB).
+2. Extrae la carpeta y haz doble clic en `glass-dock`. Si KDE te pregunta algo, elige **Lanzar**.
+3. ¿No pasa nada? Abre un terminal en la carpeta y escribe `sh installer.sh`.
+
+No pide contraseña. Para desinstalar: menú de apps, clic derecho en Glass Dock, **Desinstalar**. Todavía no hay actualizaciones automáticas: vuelve aquí para la nueva versión, tus ajustes se conservan.
+
+| Escritorio | Estado |
+|---|---|
+| KDE Plasma (Wayland) | Probado en Fedora 45, en una máquina virtual. El desenfoque necesita KWin 6.7. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Sin probar todavía. |
+| GNOME (Ubuntu), X11 | No compatible por ahora. |
+
+**Sin probar todavía en un PC real:** Wi-Fi, Bluetooth, batería, varias pantallas. **Aún no está listo en Linux:** el Glass Club, las llamadas y los mensajes del teléfono.
+
+¿Algo va mal? Escríbenos en [Discord](https://discord.gg/ZyQV9QTNZ7) con el nombre de tu Linux y de tu escritorio.
 
 ## Preguntas
 

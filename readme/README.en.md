@@ -14,6 +14,12 @@ A glass dock for Windows.
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-en-sombre.svg"><img src="../docs/linux-bouton-en-clair.svg" alt="Download for Linux (beta)"></picture></a>
+
+<sub>Beta · 64-bit PC · Tried on Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-en.svg" alt="Join the Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@ Color, glass, size: you see every setting live. On first launch, a welcome scree
 > Windows may show "Windows protected your PC": this is normal for an independent app whose signature Windows doesn't know yet. Click **More info**, then **Run anyway**. The VirusTotal scans and the file's hash are in [SECURITY.md](../SECURITY.md).
 
 > **Good to know.** Glass Dock by Nixouuu is free and only available here on GitHub. "GlassDock by MaMITs", on the Microsoft Store, is a different app by another team: the two are not connected.
+
+## Linux (beta)
+
+<img src="../docs/linux-centre-en.webp" alt="Glass Dock on Fedora KDE" width="100%">
+
+The same dock, on Linux. This is a first test version: expect some bugs.
+
+1. [Download the Linux beta](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64-bit PC, 16 MB).
+2. Extract the folder, then double-click `glass-dock`. If KDE asks a question, choose **Launch**.
+3. Nothing happens? Open a terminal in the folder and type `sh installer.sh`.
+
+No password needed. To uninstall: app menu, right-click Glass Dock, **Uninstall**. There are no automatic updates yet: come back here for the new version, your settings are kept.
+
+| Desktop | Status |
+|---|---|
+| KDE Plasma (Wayland) | Tried on Fedora 45, in a virtual machine. Blur needs KWin 6.7. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Not tried yet. |
+| GNOME (Ubuntu), X11 | Not supported for now. |
+
+**Not tried on a real PC yet:** Wi-Fi, Bluetooth, battery, several screens. **Not ready on Linux yet:** the Glass Club, phone calls and messages.
+
+Something wrong? Tell us on [Discord](https://discord.gg/ZyQV9QTNZ7), with the name of your Linux and desktop.
 
 ## Questions
 

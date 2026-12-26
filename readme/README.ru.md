@@ -14,6 +14,12 @@
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-ru-sombre.svg"><img src="../docs/linux-bouton-ru-clair.svg" alt="Скачать для Linux (бета)"></picture></a>
+
+<sub>Бета · 64-битный ПК · Проверено на Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-ru.svg" alt="Присоединиться к Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@ Dunes бесплатны для всех. «Угли», «Иней» и «Нео
 > Windows может показать «Система Windows защитила ваш компьютер»: это нормально для независимого приложения, подпись которого Windows ещё не знает. Нажмите **Подробнее**, затем **Выполнить в любом случае**. Проверки VirusTotal и хеш файла есть в [SECURITY.md](../SECURITY.md).
 
 > **Полезно знать.** Glass Dock by Nixouuu бесплатен и доступен только здесь, на GitHub. «GlassDock by MaMITs» в Microsoft Store — это другое приложение от другой команды: они не связаны между собой.
+
+## Linux (бета)
+
+<img src="../docs/linux-centre-en.webp" alt="Glass Dock в Fedora KDE" width="100%">
+
+Тот же док, но на Linux. Это первая пробная версия: возможны ошибки.
+
+1. [Скачайте бету для Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64-битный ПК, 16 МБ).
+2. Распакуйте папку и дважды щёлкните `glass-dock`. Если KDE задаст вопрос, выберите **Запустить**.
+3. Ничего не происходит? Откройте терминал в этой папке и введите `sh installer.sh`.
+
+Пароль не нужен. Чтобы удалить: меню приложений, правый щелчок по Glass Dock, **Удалить**. Автоматических обновлений пока нет: за новой версией возвращайтесь сюда, ваши настройки сохранятся.
+
+| Рабочий стол | Состояние |
+|---|---|
+| KDE Plasma (Wayland) | Проверено на Fedora 45, в виртуальной машине. Для размытия нужен KWin 6.7. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Ещё не проверено. |
+| GNOME (Ubuntu), X11 | Пока не поддерживается. |
+
+**Ещё не проверено на настоящем ПК:** Wi-Fi, Bluetooth, батарея, несколько экранов. **Ещё не готово на Linux:** Glass Club, телефонные звонки и сообщения.
+
+Что-то не так? Напишите нам в [Discord](https://discord.gg/ZyQV9QTNZ7) и укажите название вашего Linux и рабочего стола.
 
 ## Вопросы
 

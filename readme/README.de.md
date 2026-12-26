@@ -14,6 +14,12 @@ Ein Dock aus Glas für Windows.
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-de-sombre.svg"><img src="../docs/linux-bouton-de-clair.svg" alt="Für Linux herunterladen (Beta)"></picture></a>
+
+<sub>Beta · 64-Bit-PC · Getestet auf Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-de.svg" alt="Discord beitreten"></a>
 
 <details>
@@ -74,6 +80,28 @@ Farbe, Glas, Größe: Du siehst jede Einstellung live. Beim ersten Start richtet
 > Windows zeigt vielleicht „Der Computer wurde durch Windows geschützt“ an: Das ist normal bei einer unabhängigen App, deren Signatur Windows noch nicht kennt. Klicke auf **Weitere Informationen**, dann auf **Trotzdem ausführen**. Die VirusTotal-Prüfungen und der Hash der Datei stehen in [SECURITY.md](../SECURITY.md).
 
 > **Gut zu wissen.** Glass Dock by Nixouuu ist kostenlos und nur hier auf GitHub erhältlich. „GlassDock by MaMITs“ im Microsoft Store ist eine andere App von einem anderen Team: Die beiden haben nichts miteinander zu tun.
+
+## Linux (Beta)
+
+<img src="../docs/linux-centre-en.webp" alt="Glass Dock auf Fedora KDE" width="100%">
+
+Das gleiche Dock, unter Linux. Das ist eine erste Testversion: Rechne mit ein paar Fehlern.
+
+1. [Lade die Linux-Beta herunter](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64-Bit-PC, 16 MB).
+2. Entpacke den Ordner und doppelklicke dann auf `glass-dock`. Wenn KDE dich etwas fragt, wähle **Starten**.
+3. Es passiert nichts? Öffne ein Terminal im Ordner und gib `sh installer.sh` ein.
+
+Kein Passwort nötig. Zum Deinstallieren: App-Menü, Rechtsklick auf Glass Dock, **Deinstallieren**. Automatische Updates gibt es noch nicht: Komm für die neue Version hierher zurück, deine Einstellungen bleiben erhalten.
+
+| Desktop | Status |
+|---|---|
+| KDE Plasma (Wayland) | Getestet auf Fedora 45, in einer virtuellen Maschine. Die Unschärfe braucht KWin 6.7. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Noch nicht getestet. |
+| GNOME (Ubuntu), X11 | Vorerst nicht unterstützt. |
+
+**Noch nicht auf einem echten PC getestet:** Wi-Fi, Bluetooth, Akku, mehrere Bildschirme. **Unter Linux noch nicht fertig:** der Glass Club, Anrufe und Nachrichten vom Handy.
+
+Etwas klappt nicht? Schreib uns auf [Discord](https://discord.gg/ZyQV9QTNZ7) und nenne dein Linux und deinen Desktop.
 
 ## Fragen
 

@@ -14,6 +14,12 @@
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-fa-sombre.svg"><img src="../docs/linux-bouton-fa-clair.svg" alt="دانلود برای Linux (بتا)"></picture></a>
+
+<sub>بتا · رایانهٔ 64 بیتی · امتحان‌شده روی Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-fa.svg" alt="پیوستن به Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@ Dunes برای همه رایگان است. اخگر، یخبندان و نئون
 > ممکن است Windows پیام «Windows از رایانهٔ شما محافظت کرد» را نشان دهد: این برای برنامه‌ای مستقل که Windows هنوز امضایش را نمی‌شناسد عادی است. روی **اطلاعات بیشتر** و سپس **در هر صورت اجرا شود** کلیک کنید. نتایج اسکن VirusTotal و هش فایل در [SECURITY.md](../SECURITY.md) است.
 
 > **خوب است بدانید.** برنامهٔ Glass Dock by Nixouuu رایگان است و فقط همین‌جا، در GitHub، در دسترس است. «GlassDock by MaMITs» در Microsoft Store برنامهٔ دیگری از یک تیم دیگر است: این دو به هم ارتباطی ندارند.
+
+## Linux (بتا)
+
+<img src="../docs/linux-centre-en.webp" alt="برنامهٔ Glass Dock روی Fedora KDE" width="100%">
+
+همان داک، روی Linux. این اولین نسخهٔ آزمایشی است: ممکن است چند باگ داشته باشد.
+
+1. [دانلود نسخهٔ بتای Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (رایانهٔ 64 بیتی، 16 مگابایت).
+2. پوشه را از حالت فشرده خارج کنید، سپس روی `glass-dock` دوبار کلیک کنید. اگر KDE سؤالی پرسید، **Launch** را انتخاب کنید.
+3. اتفاقی نیفتاد؟ در همان پوشه یک ترمینال باز کنید و `sh installer.sh` را تایپ کنید.
+
+رمز عبور لازم نیست. برای حذف نصب: منوی برنامه‌ها، راست‌کلیک روی Glass Dock، سپس **حذف نصب**. فعلاً به‌روزرسانی خودکار ندارد: برای نسخهٔ جدید به همین‌جا برگردید، تنظیمات شما می‌مانند.
+
+| میزکار | وضعیت |
+|---|---|
+| KDE Plasma (Wayland) | <span dir="rtl">روی Fedora 45 امتحان شده، در یک ماشین مجازی. تاری به KWin 6.7 نیاز دارد.</span> |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | هنوز امتحان نشده. |
+| GNOME (Ubuntu), X11 | فعلاً پشتیبانی نمی‌شود. |
+
+**هنوز روی رایانهٔ واقعی امتحان نشده:** Wi-Fi، Bluetooth، باتری، چند نمایشگر. **هنوز در Linux آماده نیست:** Glass Club، تماس‌ها و پیام‌های تلفن.
+
+مشکلی هست؟ در [Discord](https://discord.gg/ZyQV9QTNZ7) به ما بگویید، همراه با نام Linux و میزکارتان.
 
 ## پرسش‌ها
 

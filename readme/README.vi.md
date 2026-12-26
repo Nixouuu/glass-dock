@@ -14,6 +14,12 @@ Dock bằng kính cho Windows.
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-vi-sombre.svg"><img src="../docs/linux-bouton-vi-clair.svg" alt="Tải cho Linux (beta)"></picture></a>
+
+<sub>Beta · PC 64-bit · Đã thử trên Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-vi.svg" alt="Tham gia Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@ Màu sắc, kính, kích thước: bạn thấy ngay kết quả của từng c�
 > Windows có thể hiện “Windows đã bảo vệ PC của bạn”: điều này bình thường với một ứng dụng độc lập có chữ ký mà Windows chưa biết. Nhấp **Thông tin thêm**, rồi **Vẫn chạy**. Kết quả quét VirusTotal và mã băm của tệp có trong [SECURITY.md](../SECURITY.md).
 
 > **Nên biết.** Glass Dock by Nixouuu miễn phí và chỉ có tại đây, trên GitHub. “GlassDock by MaMITs” trên Microsoft Store là một ứng dụng khác của một nhóm khác: hai ứng dụng không liên quan đến nhau.
+
+## Linux (beta)
+
+<img src="../docs/linux-centre-en.webp" alt="Glass Dock trên Fedora KDE" width="100%">
+
+Vẫn là dock đó, trên Linux. Đây là phiên bản thử nghiệm đầu tiên: có thể vẫn còn lỗi.
+
+1. [Tải bản beta cho Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (PC 64-bit, 16 MB).
+2. Giải nén thư mục, rồi nhấp đúp vào `glass-dock`. Nếu KDE hỏi, hãy chọn **Launch**.
+3. Không có gì xảy ra? Mở terminal trong thư mục đó và gõ `sh installer.sh`.
+
+Không cần mật khẩu. Để gỡ cài đặt: menu ứng dụng, nhấp chuột phải vào Glass Dock, **Gỡ cài đặt**. Hiện chưa có cập nhật tự động: hãy quay lại đây để tải phiên bản mới, cài đặt của bạn vẫn được giữ nguyên.
+
+| Môi trường desktop | Trạng thái |
+|---|---|
+| KDE Plasma (Wayland) | Đã thử trên Fedora 45, trong máy ảo. Hiệu ứng mờ cần KWin 6.7. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Chưa thử. |
+| GNOME (Ubuntu), X11 | Hiện chưa hỗ trợ. |
+
+**Chưa thử trên PC thật:** Wi-Fi, Bluetooth, pin, nhiều màn hình. **Chưa sẵn sàng trên Linux:** Glass Club, cuộc gọi và tin nhắn điện thoại.
+
+Có gì không ổn? Hãy báo cho chúng tôi trên [Discord](https://discord.gg/ZyQV9QTNZ7), kèm tên bản Linux và môi trường desktop của bạn.
 
 ## Câu hỏi
 

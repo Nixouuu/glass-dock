@@ -14,6 +14,12 @@ Szklany dock dla Windows.
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-pl-sombre.svg"><img src="../docs/linux-bouton-pl-clair.svg" alt="Pobierz dla Linuksa (beta)"></picture></a>
+
+<sub>Beta · Komputer 64-bitowy · Wypróbowano na Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-pl.svg" alt="Dołącz do Discorda"></a>
 
 <details>
@@ -74,6 +80,28 @@ Kolor, szkło, rozmiar: każde ustawienie widzisz na żywo. Przy pierwszym uruch
 > Windows może wyświetlić „System Windows ochronił ten komputer”: to normalne w przypadku niezależnej aplikacji, której podpisu Windows jeszcze nie zna. Kliknij **Więcej informacji**, a potem **Uruchom mimo to**. Skany VirusTotal i hash pliku znajdziesz w [SECURITY.md](../SECURITY.md).
 
 > **Warto wiedzieć.** Glass Dock by Nixouuu jest darmowy i dostępny tylko tutaj, na GitHubie. „GlassDock by MaMITs” w Microsoft Store to inna aplikacja, stworzona przez inny zespół: nie są ze sobą powiązane.
+
+## Linux (beta)
+
+<img src="../docs/linux-centre-en.webp" alt="Glass Dock na Fedorze KDE" width="100%">
+
+Ten sam dock, na Linuksie. To pierwsza wersja testowa: mogą pojawić się błędy.
+
+1. [Pobierz betę dla Linuksa](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (komputer 64-bitowy, 16 MB).
+2. Rozpakuj folder, a potem kliknij dwukrotnie `glass-dock`. Jeśli KDE o coś zapyta, wybierz **Uruchom**.
+3. Nic się nie dzieje? Otwórz terminal w tym folderze i wpisz `sh installer.sh`.
+
+Hasło nie jest potrzebne. Aby odinstalować: menu aplikacji, prawy przycisk myszy na Glass Dock, **Odinstaluj**. Na razie nie ma automatycznych aktualizacji: wróć tutaj po nową wersję, twoje ustawienia zostaną zachowane.
+
+| Pulpit | Stan |
+|---|---|
+| KDE Plasma (Wayland) | Wypróbowano na Fedora 45, w maszynie wirtualnej. Rozmycie wymaga KWin 6.7. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Jeszcze nie wypróbowano. |
+| GNOME (Ubuntu), X11 | Na razie nieobsługiwane. |
+
+**Jeszcze nie wypróbowano na prawdziwym komputerze:** Wi-Fi, Bluetooth, bateria, kilka ekranów. **Jeszcze niegotowe na Linuksie:** Glass Club, połączenia i wiadomości z telefonu.
+
+Coś nie działa? Napisz do nas na [Discordzie](https://discord.gg/ZyQV9QTNZ7) i podaj nazwę swojego Linuksa i pulpitu.
 
 ## Pytania
 

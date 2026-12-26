@@ -14,6 +14,12 @@
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-uk-sombre.svg"><img src="../docs/linux-bouton-uk-clair.svg" alt="Завантажити для Linux (бета)"></picture></a>
+
+<sub>Бета · 64-бітний ПК · Перевірено на Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-uk.svg" alt="Приєднатися до Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@ Dunes безкоштовні для всіх. «Жар», «Іній» і «Не
 > Windows може показати «Windows захистив ваш ПК»: це нормально для незалежного застосунку, підпис якого Windows ще не знає. Натисніть **Докладніше**, потім **Усе одно запустити**. Перевірки VirusTotal і хеш файлу є в [SECURITY.md](../SECURITY.md).
 
 > **Варто знати.** Glass Dock by Nixouuu безкоштовний і доступний лише тут, на GitHub. «GlassDock by MaMITs» у Microsoft Store — це інший застосунок від іншої команди: вони не пов’язані між собою.
+
+## Linux (бета)
+
+<img src="../docs/linux-centre-en.webp" alt="Glass Dock у Fedora KDE" width="100%">
+
+Той самий док, але на Linux. Це перша пробна версія: можливі помилки.
+
+1. [Завантажте бету для Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64-бітний ПК, 16 МБ).
+2. Розпакуйте папку й двічі клацніть `glass-dock`. Якщо KDE щось запитає, виберіть **Запустити**.
+3. Нічого не відбувається? Відкрийте термінал у цій папці та введіть `sh installer.sh`.
+
+Пароль не потрібен. Щоб видалити: меню застосунків, клацніть правою кнопкою Glass Dock, **Видалити**. Автоматичних оновлень поки немає: по нову версію повертайтеся сюди, ваші налаштування збережуться.
+
+| Стільниця | Стан |
+|---|---|
+| KDE Plasma (Wayland) | Перевірено на Fedora 45, у віртуальній машині. Для розмиття потрібен KWin 6.7. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Ще не перевірено. |
+| GNOME (Ubuntu), X11 | Поки не підтримується. |
+
+**Ще не перевірено на справжньому ПК:** Wi-Fi, Bluetooth, батарея, кілька екранів. **Ще не готово на Linux:** Glass Club, телефонні дзвінки й повідомлення.
+
+Щось не так? Напишіть нам у [Discord](https://discord.gg/ZyQV9QTNZ7) і вкажіть назву вашого Linux і стільниці.
 
 ## Питання
 

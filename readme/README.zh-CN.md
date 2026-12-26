@@ -14,6 +14,12 @@ Windows 上的玻璃程序坞。
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-zh-CN-sombre.svg"><img src="../docs/linux-bouton-zh-CN-clair.svg" alt="下载 Linux 版（测试版）"></picture></a>
+
+<sub>测试版 · 64 位电脑 · 已在 Fedora KDE 上试过</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-zh-CN.svg" alt="加入 Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@ Dunes 对所有人免费。余烬、霜和霓虹，以及之后每月三款新�
 > Windows 可能会显示“Windows 已保护你的电脑”：对于签名还不为 Windows 所知的独立应用来说，这是正常现象。点击**更多信息**，然后点击**仍要运行**。VirusTotal 扫描结果和文件的哈希值都在 [SECURITY.md](../SECURITY.md) 里。
 
 > **温馨提示。** Glass Dock by Nixouuu 免费，且只在 GitHub 的这个页面提供下载。Microsoft Store 上的“GlassDock by MaMITs”是另一个团队开发的另一款应用，两者没有关联。
+
+## Linux (测试版)
+
+<img src="../docs/linux-centre-en.webp" alt="Fedora KDE 上的 Glass Dock" width="100%">
+
+同样的程序坞，现在也能在 Linux 上用。这是第一个试用版本，可能还有一些问题。
+
+1. [下载 Linux 测试版](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz)（64 位电脑，16 MB）。
+2. 解压文件夹，然后双击 `glass-dock`。如果 KDE 弹出询问，选择 **启动**。
+3. 没有反应？在该文件夹中打开终端，输入 `sh installer.sh`。
+
+无需密码。卸载方法：打开应用菜单，右键点击 Glass Dock，选择**卸载**。目前还没有自动更新：请回到这里获取新版本，你的设置会保留。
+
+| 桌面环境 | 状态 |
+|---|---|
+| KDE Plasma (Wayland) | 已在虚拟机中的 Fedora 45 上试过。模糊效果需要 KWin 6.7。 |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | 还没试过。 |
+| GNOME (Ubuntu), X11 | 暂不支持。 |
+
+**还没在真实电脑上试过：** Wi-Fi、蓝牙、电池、多个屏幕。 **在 Linux 上还没准备好：** Glass Club、手机通话和短信。
+
+遇到问题？在 [Discord](https://discord.gg/ZyQV9QTNZ7) 上告诉我们，并附上你的 Linux 和桌面环境名称。
 
 ## 常见问题
 

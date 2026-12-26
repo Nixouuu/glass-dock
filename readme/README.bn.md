@@ -14,6 +14,12 @@ Windows-এর জন্য কাচের ডক।
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-bn-sombre.svg"><img src="../docs/linux-bouton-bn-clair.svg" alt="Linux-এর জন্য ডাউনলোড (বিটা)"></picture></a>
+
+<sub>বিটা · 64-বিট PC · Fedora KDE-তে চালিয়ে দেখা</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-bn.svg" alt="Discord-এ যোগ দিন"></a>
 
 <details>
@@ -74,6 +80,28 @@ Dunes সবার জন্য বিনামূল্যে। অঙ্গ�
 > Windows হয়তো “Windows আপনার PC সুরক্ষিত করেছে” দেখাবে: যে স্বাধীন অ্যাপের স্বাক্ষর Windows এখনও চেনে না, তার ক্ষেত্রে এটা স্বাভাবিক। **আরও তথ্য**-এ ক্লিক করুন, তারপর **যেভাবেই হোক চালান**-এ। VirusTotal স্ক্যান ও ফাইলের হ্যাশ [SECURITY.md](../SECURITY.md)-এ আছে।
 
 > **জেনে রাখুন।** Glass Dock by Nixouuu বিনামূল্যে এবং শুধু এখানেই, GitHub-এ পাওয়া যায়। Microsoft Store-এর “GlassDock by MaMITs” অন্য একটি দলের তৈরি আলাদা অ্যাপ: দুটির মধ্যে কোনো সম্পর্ক নেই।
+
+## Linux (বিটা)
+
+<img src="../docs/linux-centre-en.webp" alt="Fedora KDE-তে Glass Dock" width="100%">
+
+একই ডক, এবার Linux-এ। এটি প্রথম পরীক্ষামূলক সংস্করণ: কিছু বাগ থাকতে পারে।
+
+1. [Linux বিটা ডাউনলোড করুন](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64-বিট PC, 16 MB)।
+2. ফোল্ডারটি এক্সট্র্যাক্ট করুন, তারপর `glass-dock`-এ ডাবল-ক্লিক করুন। KDE কোনো প্রশ্ন করলে **Launch** বেছে নিন।
+3. কিছুই হচ্ছে না? ফোল্ডারের ভেতরে টার্মিনাল খুলে `sh installer.sh` টাইপ করুন।
+
+কোনো পাসওয়ার্ড লাগে না। আনইনস্টল করতে: অ্যাপের মেনু, Glass Dock-এ ডান-ক্লিক, তারপর **আনইনস্টল**। এখনও স্বয়ংক্রিয় আপডেট নেই: নতুন সংস্করণের জন্য এখানে ফিরে আসুন, আপনার সেটিংস থেকে যাবে।
+
+| ডেস্কটপ | অবস্থা |
+|---|---|
+| KDE Plasma (Wayland) | Fedora 45-এ চালিয়ে দেখা হয়েছে, ভার্চুয়াল মেশিনে। ব্লারের জন্য KWin 6.7 লাগে। |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | এখনও চালিয়ে দেখা হয়নি। |
+| GNOME (Ubuntu), X11 | আপাতত সমর্থিত নয়। |
+
+**আসল PC-তে এখনও চালিয়ে দেখা হয়নি:** Wi-Fi, Bluetooth, ব্যাটারি, একাধিক স্ক্রিন। **Linux-এ এখনও তৈরি নয়:** Glass Club, ফোনের কল ও মেসেজ।
+
+কোনো সমস্যা? [Discord](https://discord.gg/ZyQV9QTNZ7)-এ আমাদের জানান, সঙ্গে আপনার Linux ও ডেস্কটপের নাম লিখুন।
 
 ## প্রশ্ন
 

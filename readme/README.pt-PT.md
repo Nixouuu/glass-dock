@@ -14,6 +14,12 @@ Um dock de vidro para o Windows.
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-pt-PT-sombre.svg"><img src="../docs/linux-bouton-pt-PT-clair.svg" alt="Transferir para Linux (beta)"></picture></a>
+
+<sub>Beta · PC de 64 bits · Testado no Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-pt-PT.svg" alt="Entrar no Discord"></a>
 
 <details>
@@ -74,6 +80,28 @@ Cor, vidro, tamanho: vês cada ajuste em direto. Na primeira vez, um ecrã de bo
 > O Windows pode mostrar "O Windows protegeu o seu PC": é normal numa app independente cuja assinatura o Windows ainda não conhece. Clica em **Mais informações** e depois em **Executar mesmo assim**. As análises do VirusTotal e o hash do ficheiro estão em [SECURITY.md](../SECURITY.md).
 
 > **Bom saber.** Glass Dock by Nixouuu é grátis e só pode ser descarregado aqui, no GitHub. «GlassDock by MaMITs», na Microsoft Store, é outra app, feita por outra equipa: as duas não têm ligação.
+
+## Linux (beta)
+
+<img src="../docs/linux-centre-en.webp" alt="Glass Dock no Fedora KDE" width="100%">
+
+O mesmo dock, no Linux. Esta é uma primeira versão de teste: pode ter alguns erros.
+
+1. [Transfere a beta para Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (PC de 64 bits, 16 MB).
+2. Extrai a pasta e faz duplo clique em `glass-dock`. Se o KDE te perguntar alguma coisa, escolhe **Iniciar**.
+3. Não acontece nada? Abre um terminal na pasta e escreve `sh installer.sh`.
+
+Não é preciso palavra-passe. Para desinstalar: menu de apps, clique direito em Glass Dock, **Desinstalar**. Ainda não há atualizações automáticas: volta aqui para obter a nova versão, os teus ajustes mantêm-se.
+
+| Ambiente | Estado |
+|---|---|
+| KDE Plasma (Wayland) | Testado no Fedora 45, numa máquina virtual. O desfoque precisa do KWin 6.7. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Ainda não testado. |
+| GNOME (Ubuntu), X11 | Não suportado por agora. |
+
+**Ainda não testado num PC a sério:** Wi-Fi, Bluetooth, bateria, vários ecrãs. **Ainda não está pronto no Linux:** o Glass Club, as chamadas e as mensagens do telemóvel.
+
+Alguma coisa correu mal? Escreve-nos no [Discord](https://discord.gg/ZyQV9QTNZ7), com o nome do teu Linux e do teu ambiente.
 
 ## Perguntas
 

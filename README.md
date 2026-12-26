@@ -14,6 +14,12 @@ Un dock en verre pour Windows.
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/linux-bouton-fr-sombre.svg"><img src="docs/linux-bouton-fr-clair.svg" alt="Télécharger pour Linux (bêta)"></picture></a>
+
+<sub>Bêta · PC 64 bits · Essayé sur Fedora KDE</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="docs/2.1-bouton-discord-fr.svg" alt="Rejoindre le Discord"></a>
 
 <details>
@@ -76,6 +82,28 @@ Couleur, verre, taille : chaque réglage se voit en direct. Au premier lancement
 > **Bon à savoir.** Glass Dock by Nixouuu est gratuit et se télécharge seulement ici, sur GitHub. « GlassDock by MaMITs », sur le Microsoft Store, est une autre app, faite par une autre équipe : les deux ne sont pas liées.
 >
 > *Glass Dock by Nixouuu is free and only available here on GitHub. "GlassDock by MaMITs", on the Microsoft Store, is a different app by another team: the two are not connected.*
+
+## Linux (bêta)
+
+<img src="docs/linux-centre-fr.webp" alt="Glass Dock sur Fedora KDE" width="100%">
+
+Le même dock, sur Linux. C'est une première version d'essai : il peut rester des bugs.
+
+1. [Télécharge la bêta Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (PC 64 bits, 16 Mo).
+2. Extrais le dossier, puis double-clique sur `glass-dock`. Si KDE te pose une question, choisis **Lancer**.
+3. Rien ne se passe ? Ouvre un terminal dans le dossier et tape `sh installer.sh`.
+
+Aucun mot de passe demandé. Pour désinstaller : menu des apps, clic droit sur Glass Dock, **Désinstaller**. Pas de mise à jour automatique pour l'instant : reviens ici pour la nouvelle version, tes réglages restent.
+
+| Bureau | État |
+|---|---|
+| KDE Plasma (Wayland) | Essayé sur Fedora 45, dans une machine virtuelle. Le flou demande KWin 6.7. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Pas encore essayé. |
+| GNOME (Ubuntu), X11 | Pas pris en charge pour l'instant. |
+
+**Pas encore essayé sur un vrai PC :** Wi-Fi, Bluetooth, batterie, plusieurs écrans. **Pas encore prêts sous Linux :** le Glass Club, les appels et les messages du téléphone.
+
+Un problème ? Écris-nous sur [Discord](https://discord.gg/ZyQV9QTNZ7) avec le nom de ton Linux et de ton bureau.
 
 ## Questions
 

@@ -14,6 +14,12 @@ Windows için camdan bir dock.
 
 <br>
 
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-tr-sombre.svg"><img src="../docs/linux-bouton-tr-clair.svg" alt="Linux için indir (beta)"></picture></a>
+
+<sub>Beta · 64 bit bilgisayar · Fedora KDE’de denendi</sub>
+
+<br>
+
 <a href="https://discord.gg/ZyQV9QTNZ7"><img src="../docs/2.1-bouton-discord-tr.svg" alt="Discord’a katıl"></a>
 
 <details>
@@ -74,6 +80,28 @@ Renk, cam, boyut: her ayarı anında görürsün. İlk açılışta karşılama 
 > Windows, “Windows kişisel bilgisayarınızı korudu” uyarısını gösterebilir: imzasını Windows’un henüz tanımadığı bağımsız bir uygulama için bu normaldir. **Ek bilgi**’ye, ardından **Yine de çalıştır**’a tıkla. VirusTotal taramaları ve dosyanın hash değeri [SECURITY.md](../SECURITY.md) içinde.
 
 > **Bilmekte fayda var.** Glass Dock by Nixouuu ücretsizdir ve yalnızca burada, GitHub’da bulunur. Microsoft Store’daki “GlassDock by MaMITs”, başka bir ekibin yaptığı farklı bir uygulamadır: ikisi bağlantılı değildir.
+
+## Linux (beta)
+
+<img src="../docs/linux-centre-en.webp" alt="Fedora KDE üzerinde Glass Dock" width="100%">
+
+Aynı dock, Linux’ta. Bu ilk deneme sürümü: bazı hatalar olabilir.
+
+1. [Linux beta sürümünü indir](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64 bit bilgisayar, 16 MB).
+2. Klasörü çıkar, ardından `glass-dock` dosyasına çift tıkla. KDE bir soru sorarsa **Başlat**’ı seç.
+3. Hiçbir şey olmuyor mu? Klasörde bir terminal aç ve `sh installer.sh` yaz.
+
+Parola gerekmez. Kaldırmak için: uygulama menüsü, Glass Dock’a sağ tık, **Kaldır**. Henüz otomatik güncelleme yok: yeni sürüm için buraya geri gel, ayarların korunur.
+
+| Masaüstü | Durum |
+|---|---|
+| KDE Plasma (Wayland) | Fedora 45’te, sanal makinede denendi. Bulanıklık için KWin 6.7 gerekir. |
+| Hyprland, Sway, niri, Cinnamon, XFCE, MATE, COSMIC | Henüz denenmedi. |
+| GNOME (Ubuntu), X11 | Şimdilik desteklenmiyor. |
+
+**Henüz gerçek bir bilgisayarda denenmedi:** Wi-Fi, Bluetooth, pil, birden fazla ekran. **Linux’ta henüz hazır değil:** Glass Club, telefon aramaları ve mesajları.
+
+Bir sorun mu var? Linux’unun ve masaüstünün adıyla birlikte bize [Discord](https://discord.gg/ZyQV9QTNZ7)’da yaz.
 
 ## Sorular
 

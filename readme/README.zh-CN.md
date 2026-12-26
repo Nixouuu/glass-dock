@@ -14,7 +14,7 @@ Windows 上的玻璃程序坞。
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-zh-CN-sombre.svg"><img src="../docs/linux-bouton-zh-CN-clair.svg" alt="下载 Linux 版（测试版）"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-zh-CN-sombre.svg"><img src="../docs/linux-bouton-zh-CN-clair.svg" alt="下载 Linux 版（测试版）"></picture></a>
 
 <sub>测试版 · 64 位电脑 · 已在 Fedora KDE 上试过</sub>
 
@@ -87,7 +87,7 @@ Dunes 对所有人免费。余烬、霜和霓虹，以及之后每月三款新�
 
 同样的程序坞，现在也能在 Linux 上用。这是第一个试用版本，可能还有一些问题。
 
-1. [下载 Linux 测试版](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz)（64 位电脑，16 MB）。
+1. [下载 Linux 测试版](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz)（64 位电脑，16 MB）。
 2. 解压文件夹，然后双击 `glass-dock`。如果 KDE 弹出询问，选择 **启动**。
 3. 没有反应？在该文件夹中打开终端，输入 `sh installer.sh`。
 

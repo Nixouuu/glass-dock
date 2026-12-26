@@ -14,7 +14,7 @@ Windows için camdan bir dock.
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-tr-sombre.svg"><img src="../docs/linux-bouton-tr-clair.svg" alt="Linux için indir (beta)"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-tr-sombre.svg"><img src="../docs/linux-bouton-tr-clair.svg" alt="Linux için indir (beta)"></picture></a>
 
 <sub>Beta · 64 bit bilgisayar · Fedora KDE’de denendi</sub>
 
@@ -87,7 +87,7 @@ Renk, cam, boyut: her ayarı anında görürsün. İlk açılışta karşılama 
 
 Aynı dock, Linux’ta. Bu ilk deneme sürümü: bazı hatalar olabilir.
 
-1. [Linux beta sürümünü indir](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64 bit bilgisayar, 16 MB).
+1. [Linux beta sürümünü indir](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz) (64 bit bilgisayar, 16 MB).
 2. Klasörü çıkar, ardından `glass-dock` dosyasına çift tıkla. KDE bir soru sorarsa **Başlat**’ı seç.
 3. Hiçbir şey olmuyor mu? Klasörde bir terminal aç ve `sh installer.sh` yaz.
 

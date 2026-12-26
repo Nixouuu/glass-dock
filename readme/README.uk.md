@@ -14,7 +14,7 @@
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-uk-sombre.svg"><img src="../docs/linux-bouton-uk-clair.svg" alt="Завантажити для Linux (бета)"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-uk-sombre.svg"><img src="../docs/linux-bouton-uk-clair.svg" alt="Завантажити для Linux (бета)"></picture></a>
 
 <sub>Бета · 64-бітний ПК · Перевірено на Fedora KDE</sub>
 
@@ -87,7 +87,7 @@ Dunes безкоштовні для всіх. «Жар», «Іній» і «Не
 
 Той самий док, але на Linux. Це перша пробна версія: можливі помилки.
 
-1. [Завантажте бету для Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64-бітний ПК, 16 МБ).
+1. [Завантажте бету для Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz) (64-бітний ПК, 16 МБ).
 2. Розпакуйте папку й двічі клацніть `glass-dock`. Якщо KDE щось запитає, виберіть **Запустити**.
 3. Нічого не відбувається? Відкрийте термінал у цій папці та введіть `sh installer.sh`.
 

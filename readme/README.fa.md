@@ -14,7 +14,7 @@
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-fa-sombre.svg"><img src="../docs/linux-bouton-fa-clair.svg" alt="دانلود برای Linux (بتا)"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-fa-sombre.svg"><img src="../docs/linux-bouton-fa-clair.svg" alt="دانلود برای Linux (بتا)"></picture></a>
 
 <sub>بتا · رایانهٔ 64 بیتی · امتحان‌شده روی Fedora KDE</sub>
 
@@ -87,7 +87,7 @@ Dunes برای همه رایگان است. اخگر، یخبندان و نئون
 
 همان داک، روی Linux. این اولین نسخهٔ آزمایشی است: ممکن است چند باگ داشته باشد.
 
-1. [دانلود نسخهٔ بتای Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (رایانهٔ 64 بیتی، 16 مگابایت).
+1. [دانلود نسخهٔ بتای Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz) (رایانهٔ 64 بیتی، 16 مگابایت).
 2. پوشه را از حالت فشرده خارج کنید، سپس روی `glass-dock` دوبار کلیک کنید. اگر KDE سؤالی پرسید، **Launch** را انتخاب کنید.
 3. اتفاقی نیفتاد؟ در همان پوشه یک ترمینال باز کنید و `sh installer.sh` را تایپ کنید.
 

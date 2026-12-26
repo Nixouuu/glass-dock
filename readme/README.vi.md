@@ -14,7 +14,7 @@ Dock bằng kính cho Windows.
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-vi-sombre.svg"><img src="../docs/linux-bouton-vi-clair.svg" alt="Tải cho Linux (beta)"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-vi-sombre.svg"><img src="../docs/linux-bouton-vi-clair.svg" alt="Tải cho Linux (beta)"></picture></a>
 
 <sub>Beta · PC 64-bit · Đã thử trên Fedora KDE</sub>
 
@@ -87,7 +87,7 @@ Màu sắc, kính, kích thước: bạn thấy ngay kết quả của từng c�
 
 Vẫn là dock đó, trên Linux. Đây là phiên bản thử nghiệm đầu tiên: có thể vẫn còn lỗi.
 
-1. [Tải bản beta cho Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (PC 64-bit, 16 MB).
+1. [Tải bản beta cho Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz) (PC 64-bit, 16 MB).
 2. Giải nén thư mục, rồi nhấp đúp vào `glass-dock`. Nếu KDE hỏi, hãy chọn **Launch**.
 3. Không có gì xảy ra? Mở terminal trong thư mục đó và gõ `sh installer.sh`.
 

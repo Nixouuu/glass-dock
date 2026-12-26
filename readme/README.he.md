@@ -14,7 +14,7 @@
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-he-sombre.svg"><img src="../docs/linux-bouton-he-clair.svg" alt="הורדה עבור Linux (בטא)"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-he-sombre.svg"><img src="../docs/linux-bouton-he-clair.svg" alt="הורדה עבור Linux (בטא)"></picture></a>
 
 <sub>בטא · מחשב 64 סיביות · נוסה ב-Fedora KDE</sub>
 
@@ -87,7 +87,7 @@ Dunes חינם לכולם. גחלים, כפור וניאון, ואחר כך של
 
 אותו מעגן, ב-Linux. זו גרסת ניסיון ראשונה: ייתכנו כמה באגים.
 
-1. [הורידו את גרסת הבטא ל-Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (מחשב 64 סיביות, 16 מ"ב).
+1. [הורידו את גרסת הבטא ל-Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz) (מחשב 64 סיביות, 16 מ"ב).
 2. חלצו את התיקייה, ואז לחצו לחיצה כפולה על `glass-dock`. אם KDE שואל שאלה, בחרו **הרצה**.
 3. לא קורה כלום? פתחו מסוף בתוך התיקייה והקלידו `sh installer.sh`.
 

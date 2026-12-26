@@ -14,7 +14,7 @@
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-ar-sombre.svg"><img src="../docs/linux-bouton-ar-clair.svg" alt="تنزيل لنظام Linux (نسخة تجريبية)"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-ar-sombre.svg"><img src="../docs/linux-bouton-ar-clair.svg" alt="تنزيل لنظام Linux (نسخة تجريبية)"></picture></a>
 
 <sub>نسخة تجريبية · حاسوب 64 بت · جُرّبت على Fedora KDE</sub>
 
@@ -87,7 +87,7 @@
 
 شريط Dock نفسه، على Linux. هذه أول نسخة للتجربة: توقّع بعض الأخطاء.
 
-1. [نزّل النسخة التجريبية لنظام Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (حاسوب 64 بت، 16 ميغابايت).
+1. [نزّل النسخة التجريبية لنظام Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz) (حاسوب 64 بت، 16 ميغابايت).
 2. استخرج المجلد، ثم انقر نقرًا مزدوجًا على `glass-dock`. إذا طرح عليك KDE سؤالًا، فاختر **شغّل**.
 3. لم يحدث شيء؟ افتح الطرفية داخل المجلد واكتب `sh installer.sh`.
 

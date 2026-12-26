@@ -14,7 +14,7 @@ Ein Dock aus Glas für Windows.
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-de-sombre.svg"><img src="../docs/linux-bouton-de-clair.svg" alt="Für Linux herunterladen (Beta)"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-de-sombre.svg"><img src="../docs/linux-bouton-de-clair.svg" alt="Für Linux herunterladen (Beta)"></picture></a>
 
 <sub>Beta · 64-Bit-PC · Getestet auf Fedora KDE</sub>
 
@@ -87,7 +87,7 @@ Farbe, Glas, Größe: Du siehst jede Einstellung live. Beim ersten Start richtet
 
 Das gleiche Dock, unter Linux. Das ist eine erste Testversion: Rechne mit ein paar Fehlern.
 
-1. [Lade die Linux-Beta herunter](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64-Bit-PC, 16 MB).
+1. [Lade die Linux-Beta herunter](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz) (64-Bit-PC, 16 MB).
 2. Entpacke den Ordner und doppelklicke dann auf `glass-dock`. Wenn KDE dich etwas fragt, wähle **Starten**.
 3. Es passiert nichts? Öffne ein Terminal im Ordner und gib `sh installer.sh` ein.
 

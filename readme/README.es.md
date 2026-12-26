@@ -14,7 +14,7 @@ Un dock de cristal para Windows.
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-es-sombre.svg"><img src="../docs/linux-bouton-es-clair.svg" alt="Descargar para Linux (beta)"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-es-sombre.svg"><img src="../docs/linux-bouton-es-clair.svg" alt="Descargar para Linux (beta)"></picture></a>
 
 <sub>Beta · PC de 64 bits · Probado en Fedora KDE</sub>
 
@@ -87,7 +87,7 @@ Color, cristal, tamaño: ves cada ajuste al instante. La primera vez, una pantal
 
 El mismo dock, en Linux. Es una primera versión de prueba: puede tener algunos errores.
 
-1. [Descarga la beta para Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (PC de 64 bits, 16 MB).
+1. [Descarga la beta para Linux](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz) (PC de 64 bits, 16 MB).
 2. Extrae la carpeta y haz doble clic en `glass-dock`. Si KDE te pregunta algo, elige **Lanzar**.
 3. ¿No pasa nada? Abre un terminal en la carpeta y escribe `sh installer.sh`.
 

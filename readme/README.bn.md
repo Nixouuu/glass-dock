@@ -14,7 +14,7 @@ Windows-এর জন্য কাচের ডক।
 
 <br>
 
-<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-bn-sombre.svg"><img src="../docs/linux-bouton-bn-clair.svg" alt="Linux-এর জন্য ডাউনলোড (বিটা)"></picture></a>
+<a href="https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/linux-bouton-bn-sombre.svg"><img src="../docs/linux-bouton-bn-clair.svg" alt="Linux-এর জন্য ডাউনলোড (বিটা)"></picture></a>
 
 <sub>বিটা · 64-বিট PC · Fedora KDE-তে চালিয়ে দেখা</sub>
 
@@ -87,7 +87,7 @@ Dunes সবার জন্য বিনামূল্যে। অঙ্গ�
 
 একই ডক, এবার Linux-এ। এটি প্রথম পরীক্ষামূলক সংস্করণ: কিছু বাগ থাকতে পারে।
 
-1. [Linux বিটা ডাউনলোড করুন](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.0-beta/glass-dock-linux-0.1.0-x86_64.tar.gz) (64-বিট PC, 16 MB)।
+1. [Linux বিটা ডাউনলোড করুন](https://github.com/Nixouuu/glass-dock/releases/download/linux-v0.1.1-beta/glass-dock-linux-0.1.1-x86_64.tar.gz) (64-বিট PC, 16 MB)।
 2. ফোল্ডারটি এক্সট্র্যাক্ট করুন, তারপর `glass-dock`-এ ডাবল-ক্লিক করুন। KDE কোনো প্রশ্ন করলে **Launch** বেছে নিন।
 3. কিছুই হচ্ছে না? ফোল্ডারের ভেতরে টার্মিনাল খুলে `sh installer.sh` টাইপ করুন।
 
